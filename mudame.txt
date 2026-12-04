@@ -1,2 +1,3 @@
 Alterado no PC de casa 
 Alterado no CentOS CLI
+Alterado numa máquina com GUI
